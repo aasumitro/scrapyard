@@ -1185,12 +1185,12 @@ for (const [kind, map] of [
 {
   const started = performance.now()
   const GOLDEN = [
-    ['tdm', 'scrapyard', '7adc3513051f0c33'],
-    ['tdm', 'city', '5388f4dc1fb7aa50'],
-    ['ffa', 'scrapyard', 'ca5d5572baa961c7'],
-    ['ffa', 'city', '33c774551030df62'],
-    ['tdm', 'docks', '1b3f1007a8688679'],
-    ['ffa', 'docks', '6ff7d495717a622c'],
+    ['tdm', 'scrapyard', '19ffeff28effb128'],
+    ['tdm', 'city', '47834f3cf4a1184a'],
+    ['ffa', 'scrapyard', '45b02fb0000aae33'],
+    ['ffa', 'city', '5281f7fd06fa9e03'],
+    ['tdm', 'docks', 'cbfc6fb2c3678372'],
+    ['ffa', 'docks', '4bfd6944381516e1'],
   ] as const
   const played = GOLDEN.map(([kind, map]) =>
     createHash('sha256')
@@ -1224,14 +1224,14 @@ for (const [kind, map] of [
       'scrapyard',
       { ...classic('tdm'), size: 12, duration: 300, respawn: 'fast', friendlyFire: true, items: { health: true, ammo: true, powerups: true }, killLimit: 25 },
       { seat: 11, from: 30 * 60, to: 80 * 60 },
-      'da25c148e6bc6b4f',
+      'bbd4223e91b2bcad',
     ],
     [
       'ffa',
       'city',
       { ...classic('ffa'), size: 2, duration: 300, respawn: 'normal', items: { health: false, ammo: false, powerups: false } },
       undefined,
-      '8814d9f16b75b25d',
+      '7d7db21975034fbf',
     ],
   ]
   const played = CUSTOM_PINS.map(([kind, map, settings, away]) => {

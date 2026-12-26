@@ -15,6 +15,7 @@ version it shipped with.
 - Dependencies updated in the game and the site. Held back: three at 0.187 (0.188 removes
   `GTAOPass`, the High quality's occlusion), the site's TypeScript at 6.0 (`typescript-eslint`
   and `@astrojs/check` don't take 7 yet), `@types/node` at 24 (the Node that CI and the server run).
+- Rapier 0.20 → 0.21: the physics differ slightly, so the pinned bot matches have new hashes.
 
 ### Game (`game/`)
 
