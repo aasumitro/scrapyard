@@ -247,7 +247,7 @@ It dumps Nakama's database and archives the game server's match records (not the
 
 ### Our CI Deploy
 
-The maintainers' setup: [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml) builds, uploads and rolls our staging server after CI passes on a push to `main`, then smoke-tests it from outside, with no stored credentials (**GitHub OIDC → GCP Workload Identity Federation → OS Login over IAP**). Its header lists the repository variables and secrets it needs. In a fork with Actions on, a push to its `main` runs it too, and it fails without them: delete or disable it unless you copy that setup.
+An example, not active: our staging server is gone. [`.github/workflows/deploy.yml.example`](.github/workflows/deploy.yml.example) builds, uploads and rolls a staging server after CI passes on a push to `main`, then smoke-tests it from outside, with no stored credentials (**GitHub OIDC → GCP Workload Identity Federation → OS Login over IAP**). Its header lists the repository variables and secrets it needs. To use it, set those up and rename it to `deploy.yml`. Dependabot doesn't update the action versions in an `.example` file: check them first.
 
 ---
 

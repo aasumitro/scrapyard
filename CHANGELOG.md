@@ -10,6 +10,8 @@ version it shipped with.
 - The repository is `aasumitro/scrapyard` (was `aasumitro/bbmvc`; GitHub redirects the old
   name): the README's CI badge, the game's main menu and the site link to it. The deploy's
   Google sign-in now checks the repository by id, not by name, so a rename no longer breaks it.
+- The deploy workflow is off, its server gone: `.github/workflows/deploy.yml.example`, kept as an
+  example. A push to `main` runs CI only.
 
 ### Game (`game/`)
 
