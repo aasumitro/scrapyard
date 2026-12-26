@@ -10,6 +10,12 @@ version it shipped with.
 - The repository is `aasumitro/scrapyard` (was `aasumitro/bbmvc`; GitHub redirects the old
   name): the README's CI badge, the game's main menu and the site link to it. The deploy's
   Google sign-in now checks the repository by id, not by name, so a rename no longer breaks it.
+- The deploy workflow is off, its server gone: `.github/workflows/deploy.yml.example`, kept as an
+  example. A push to `main` runs CI only.
+- Dependencies updated in the game and the site. Held back: three at 0.187 (0.188 removes
+  `GTAOPass`, the High quality's occlusion), the site's TypeScript at 6.0 (`typescript-eslint`
+  and `@astrojs/check` don't take 7 yet), `@types/node` at 24 (the Node that CI and the server run).
+- Rapier 0.20 → 0.21: the physics differ slightly, so the pinned bot matches have new hashes.
 
 ### Game (`game/`)
 

@@ -5,9 +5,9 @@ The game is called **Scrapyard**: multiplayer car combat in the browser. Pick an
 Scrapyard is in active development: new arenas, machines, and weapons land with each version.
 
 [![CI](https://github.com/aasumitro/scrapyard/actions/workflows/ci.yml/badge.svg)](.github/workflows/ci.yml)
-[![TypeScript](https://img.shields.io/badge/TypeScript-6.0-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-7.1-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black)](https://react.dev/)
-[![Three.js](https://img.shields.io/badge/Three.js-r186-black?logo=three.js)](https://threejs.org/)
+[![Three.js](https://img.shields.io/badge/Three.js-r187-black?logo=three.js)](https://threejs.org/)
 [![Rapier](https://img.shields.io/badge/Physics-Rapier3D-orange)](https://rapier.rs/)
 [![Nakama](https://img.shields.io/badge/Accounts-Nakama-7B42BC)](https://heroiclabs.com/nakama/)
 [![Astro](https://img.shields.io/badge/Site-Astro_7-BC52EE?logo=astro&logoColor=white)](https://astro.build/)
@@ -247,7 +247,7 @@ It dumps Nakama's database and archives the game server's match records (not the
 
 ### Our CI Deploy
 
-The maintainers' setup: [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml) builds, uploads and rolls our staging server after CI passes on a push to `main`, then smoke-tests it from outside, with no stored credentials (**GitHub OIDC → GCP Workload Identity Federation → OS Login over IAP**). Its header lists the repository variables and secrets it needs. In a fork with Actions on, a push to its `main` runs it too, and it fails without them: delete or disable it unless you copy that setup.
+An example, not active: our staging server is gone. [`.github/workflows/deploy.yml.example`](.github/workflows/deploy.yml.example) builds, uploads and rolls a staging server after CI passes on a push to `main`, then smoke-tests it from outside, with no stored credentials (**GitHub OIDC → GCP Workload Identity Federation → OS Login over IAP**). Its header lists the repository variables and secrets it needs. To use it, set those up and rename it to `deploy.yml`. Dependabot doesn't update the action versions in an `.example` file: check them first.
 
 ---
 

@@ -11,31 +11,31 @@
     "check": "node src/lib/nakama/nakama.check.mts"
   },
   "dependencies": {
-    "@astrojs/markdown-remark": "^7.3.1",
-    "@astrojs/mdx": "^8.0.2",
-    "@astrojs/react": "^7.0.0",
-    "@fontsource-variable/fraunces": "^5.3.0",
-    "@fontsource-variable/manrope": "^5.3.0",
+    "@astrojs/markdown-remark": "^7.4.0",
+    "@astrojs/mdx": "^8.2.1",
+    "@astrojs/react": "^7.1.11",
+    "@fontsource-variable/fraunces": "^6.0.0",
+    "@fontsource-variable/manrope": "^6.0.0",
     "@heroiclabs/nakama-js": "^2.8.0",
-    "@tailwindcss/vite": "^4.3.3",
-    "astro": "^7.3.5",
-    "react": "^19.3.0",
-    "react-dom": "^19.3.0",
+    "@tailwindcss/vite": "^4.3.5",
+    "astro": "^7.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
     "remark-gfm": "^4.0.1",
-    "sharp": "^0.35.5",
-    "tailwindcss": "^4.3.3"
+    "sharp": "^0.35.6",
+    "tailwindcss": "^4.3.5"
   },
   "devDependencies": {
-    "@astrojs/check": "^0.9.10",
+    "@astrojs/check": "^0.9.12",
     "@eslint/js": "^10.0.1",
-    "@types/node": "^24.19.0",
-    "@types/react": "^19.3.0",
+    "@types/node": "^24.19.5",
+    "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
-    "eslint": "^10.11.0",
-    "eslint-plugin-astro": "^3.2.1",
+    "eslint": "^10.17.0",
+    "eslint-plugin-astro": "^3.2.3",
     "eslint-plugin-react-hooks": "^7.1.1",
-    "globals": "^17.12.0",
+    "globals": "^17.15.1",
     "typescript": "~6.0.0",
-    "typescript-eslint": "^8.70.1"
+    "typescript-eslint": "^8.77.0"
   }
 }

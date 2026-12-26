@@ -150,7 +150,7 @@ Authoritative server: Classic matches take 8 machines (people take bots' seats; 
 
 ## Where this project departs from the shared guides
 
-- tsconfig: TypeScript 6 is strict by default, so the tsconfigs don't set `"strict"`; `noUncheckedIndexedAccess` and `exactOptionalPropertyTypes` (`ts/tooling-and-migration.md`) are off. Don't change the tsconfigs to match the guide.
+- tsconfig: TypeScript is strict by default since 6, so the tsconfigs don't set `"strict"`; `noUncheckedIndexedAccess` and `exactOptionalPropertyTypes` (`ts/tooling-and-migration.md`) are off. Don't change the tsconfigs to match the guide.
 - File names: PascalCase components (`screens/GameCanvas.tsx`), camelCase modules (`simulation.ts`, `render/materials/canvasTextures.ts`), not `ts/patterns.md`'s kebab-case default.
 
 <!-- END:agent-rules -->
